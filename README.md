@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/) &nbsp;<sub>Nov 20</sub>
-- [Trump threatens ‘tremendous tax’ for moving AI data centers outside the US](https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax) &nbsp;<sub>Nov 20</sub>
-- [Hurried Announcement: Alessandro Masullo GRH](https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/) &nbsp;<sub>Nov 20</sub>
-- [We promoted developers into architects without informing them](https://manidoraisamy.com/developer-to-architect.html) &nbsp;<sub>Nov 20</sub>
-- [Unforced Navier-Stokes Singularity and the Generalized Riemann Hypothesis](https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/) &nbsp;<sub>Nov 20</sub>
-- [Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude](https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem) &nbsp;<sub>Nov 20</sub>
+<!-- TECH-NEWS:START -->- [The vibe-coding revolution is coming to all the gadgets](https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera) &nbsp;<sub>Nov 22</sub>
+- [Toyota, Nissan, and Honda to standardize parts to lower costs](https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/) &nbsp;<sub>Nov 22</sub>
+- [Sandwich Simulator](https://stulle.app/) &nbsp;<sub>Nov 22</sub>
+- [The UN fails to agree on rules regulating ‘killer robots’](https://www.theverge.com/tech/1039554/un-regulations-killer-robots) &nbsp;<sub>Nov 21</sub>
+- [Inkling-2-Mini in 5.4 GB Memory](https://github.com/ShinMegamiBoson/lookatmyquant) &nbsp;<sub>Nov 21</sub>
+- [Can Anthropic afford to put safety first?](https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure) &nbsp;<sub>Nov 21</sub>
 <!-- TECH-NEWS:END -->
 
 ---
