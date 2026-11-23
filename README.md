@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [The vibe-coding revolution is coming to all the gadgets](https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera) &nbsp;<sub>Nov 22</sub>
-- [Toyota, Nissan, and Honda to standardize parts to lower costs](https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/) &nbsp;<sub>Nov 22</sub>
-- [Sandwich Simulator](https://stulle.app/) &nbsp;<sub>Nov 22</sub>
-- [The UN fails to agree on rules regulating ‘killer robots’](https://www.theverge.com/tech/1039554/un-regulations-killer-robots) &nbsp;<sub>Nov 21</sub>
-- [Inkling-2-Mini in 5.4 GB Memory](https://github.com/ShinMegamiBoson/lookatmyquant) &nbsp;<sub>Nov 21</sub>
-- [Can Anthropic afford to put safety first?](https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure) &nbsp;<sub>Nov 21</sub>
+<!-- TECH-NEWS:START -->- [Tech leaders are celebrating Jensen Huang’s return](https://www.theverge.com/tech/1040069/jensen-huang-return-elon-musk-sam-altman-yay) &nbsp;<sub>Nov 23</sub>
+- [Jensen Huang is back as Nvidia’s CEO](https://www.theverge.com/tech/1039937/nvidia-ceo-jensen-huang-reinstated) &nbsp;<sub>Nov 23</sub>
+- [Meta Muse can do your Black Friday shopping at Walmart](https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday) &nbsp;<sub>Nov 23</sub>
+- [GLM-5.4: Toward Generalized Coding with Our First Loop Transformer](https://z.ai/blog/glm-5.4) &nbsp;<sub>Nov 23</sub>
+- [XNU Linux: Full OS X GUI Userspace on Linux](https://github.com/AFK-surf/xnulinux) &nbsp;<sub>Nov 23</sub>
+- [Free alternative TV network built from the Internet Archive&#39;s forgotten videos](https://spelunkr.tv) &nbsp;<sub>Nov 23</sub>
 <!-- TECH-NEWS:END -->
 
 ---
