@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Tech leaders are celebrating Jensen Huang’s return](https://www.theverge.com/tech/1040069/jensen-huang-return-elon-musk-sam-altman-yay) &nbsp;<sub>Nov 23</sub>
-- [Jensen Huang is back as Nvidia’s CEO](https://www.theverge.com/tech/1039937/nvidia-ceo-jensen-huang-reinstated) &nbsp;<sub>Nov 23</sub>
-- [Meta Muse can do your Black Friday shopping at Walmart](https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday) &nbsp;<sub>Nov 23</sub>
-- [GLM-5.4: Toward Generalized Coding with Our First Loop Transformer](https://z.ai/blog/glm-5.4) &nbsp;<sub>Nov 23</sub>
-- [XNU Linux: Full OS X GUI Userspace on Linux](https://github.com/AFK-surf/xnulinux) &nbsp;<sub>Nov 23</sub>
-- [Free alternative TV network built from the Internet Archive&#39;s forgotten videos](https://spelunkr.tv) &nbsp;<sub>Nov 23</sub>
+<!-- TECH-NEWS:START -->- [Jensen Huang deepfakes are the hot new AI slop](https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes) &nbsp;<sub>Nov 24</sub>
+- [The New York Times warns photographers not to update Photoshop over AI features](https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features) &nbsp;<sub>Nov 24</sub>
+- [LLM agents work for their parent companies, not for you](https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/) &nbsp;<sub>Nov 24</sub>
+- [2035 came early](https://fzakaria.com/2026/11/23/2035-came-early) &nbsp;<sub>Nov 24</sub>
+- [New York Bans Subscription and Post-Purchase Fees on Cars](https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription) &nbsp;<sub>Nov 24</sub>
+- [Stalwart is now a drop-in replacement for Microsoft Exchange](https://stalw.art/blog/microsoft-exchange-replacement/) &nbsp;<sub>Nov 23</sub>
 <!-- TECH-NEWS:END -->
 
 ---
