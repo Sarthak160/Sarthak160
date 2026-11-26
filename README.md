@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Amazon is reportedly in talks to end Muse AI shopping block](https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions) &nbsp;<sub>Nov 25</sub>
-- [Has vibe coding made open source the new normal for synths?](https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware) &nbsp;<sub>Nov 25</sub>
-- [Button Sounds – collection of professionally-recorded button clicks and presses](https://buttons.joshwcomeau.com/) &nbsp;<sub>Nov 25</sub>
-- [Bypassing iOS Safari&#39;s 60 FPS Limit to Build Web Applications That Feel Native](https://rida.dev/blog/bypassing-ios-safari-60-fps-limit) &nbsp;<sub>Nov 25</sub>
-- [Models Can Communicate via Inference Servers Despite Being Sandboxed](https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being) &nbsp;<sub>Nov 25</sub>
-- [Matrix Multiplication is Θ&lpar;n^2.25&rpar; [pdf]](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf) &nbsp;<sub>Nov 25</sub>
+<!-- TECH-NEWS:START -->- [42 state AGs are trying to stop Character.AI from selling users’ chats](https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats) &nbsp;<sub>Nov 26</sub>
+- [OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster](https://twitter.com/thsottiaux/status/2125784147889393806) &nbsp;<sub>Nov 26</sub>
+- [Tell HN: Lots of Ask HNs again](https://news.ycombinator.com/item?id=50649864) &nbsp;<sub>Nov 26</sub>
+- [Collection of preserved UI style guides](https://aresluna.org/ui-style-guides/) &nbsp;<sub>Nov 26</sub>
+- [Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future](https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent) &nbsp;<sub>Nov 25</sub>
+- [Much shorter version of GRH Lean verification from Anthropic](https://github.com/lsernau/grh-lean) &nbsp;<sub>Nov 25</sub>
 <!-- TECH-NEWS:END -->
 
 ---
