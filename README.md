@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [42 state AGs are trying to stop Character.AI from selling users’ chats](https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats) &nbsp;<sub>Nov 26</sub>
-- [OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster](https://twitter.com/thsottiaux/status/2125784147889393806) &nbsp;<sub>Nov 26</sub>
-- [Tell HN: Lots of Ask HNs again](https://news.ycombinator.com/item?id=50649864) &nbsp;<sub>Nov 26</sub>
-- [Collection of preserved UI style guides](https://aresluna.org/ui-style-guides/) &nbsp;<sub>Nov 26</sub>
+<!-- TECH-NEWS:START -->- [Android’s DIY widgets are a bit of vibe-coding fun](https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini) &nbsp;<sub>Nov 27</sub>
+- [42 state AGs are trying to stop Character.AI from selling users’ chats](https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats) &nbsp;<sub>Nov 26</sub>
 - [Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future](https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent) &nbsp;<sub>Nov 25</sub>
-- [Much shorter version of GRH Lean verification from Anthropic](https://github.com/lsernau/grh-lean) &nbsp;<sub>Nov 25</sub>
+- [FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space](https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers) &nbsp;<sub>Nov 25</sub>
+- [Nothing offers a full look at its AI earbuds and charging case](https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal) &nbsp;<sub>Nov 25</sub>
+- [Amazon is reportedly in talks to end Muse AI shopping block](https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions) &nbsp;<sub>Nov 25</sub>
 <!-- TECH-NEWS:END -->
 
 ---
