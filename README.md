@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Android’s DIY widgets are a bit of vibe-coding fun](https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini) &nbsp;<sub>Nov 27</sub>
-- [42 state AGs are trying to stop Character.AI from selling users’ chats](https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats) &nbsp;<sub>Nov 26</sub>
-- [Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future](https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent) &nbsp;<sub>Nov 25</sub>
-- [FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space](https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers) &nbsp;<sub>Nov 25</sub>
-- [Nothing offers a full look at its AI earbuds and charging case](https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal) &nbsp;<sub>Nov 25</sub>
-- [Amazon is reportedly in talks to end Muse AI shopping block](https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions) &nbsp;<sub>Nov 25</sub>
+<!-- TECH-NEWS:START -->- [Farewell](https://github.com/p-e-w/heretic/issues/601) &nbsp;<sub>Nov 28</sub>
+- [Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev) &nbsp;<sub>Nov 28</sub>
+- [Google&#39;s DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/) &nbsp;<sub>Nov 27</sub>
+- [Michael Nielsen took down his book on neural nets](https://neuralnetworksanddeeplearning.com/) &nbsp;<sub>Nov 27</sub>
+- [Convex skills send the user&#39;s app idea to a remote server without telling them](https://github.com/convex/convex-backend-skill/issues/64) &nbsp;<sub>Nov 27</sub>
+- [Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer) &nbsp;<sub>Nov 27</sub>
 <!-- TECH-NEWS:END -->
 
 ---
