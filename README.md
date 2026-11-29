@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Farewell](https://github.com/p-e-w/heretic/issues/601) &nbsp;<sub>Nov 28</sub>
-- [Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev) &nbsp;<sub>Nov 28</sub>
-- [Google&#39;s DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/) &nbsp;<sub>Nov 27</sub>
-- [Michael Nielsen took down his book on neural nets](https://neuralnetworksanddeeplearning.com/) &nbsp;<sub>Nov 27</sub>
-- [Convex skills send the user&#39;s app idea to a remote server without telling them](https://github.com/convex/convex-backend-skill/issues/64) &nbsp;<sub>Nov 27</sub>
-- [Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer) &nbsp;<sub>Nov 27</sub>
+<!-- TECH-NEWS:START -->- [&#39;Enormous fear&#39;: Scientist shares arrest by ICE despite pristine paper trail](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail) &nbsp;<sub>Nov 29</sub>
+- [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/) &nbsp;<sub>Nov 29</sub>
+- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) &nbsp;<sub>Nov 28</sub>
+- [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/) &nbsp;<sub>Nov 28</sub>
+- [Gmail &quot;Send as&quot; ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) &nbsp;<sub>Nov 28</sub>
+- [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera) &nbsp;<sub>Nov 28</sub>
 <!-- TECH-NEWS:END -->
 
 ---
