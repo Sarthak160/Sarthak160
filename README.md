@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [&#39;Enormous fear&#39;: Scientist shares arrest by ICE despite pristine paper trail](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail) &nbsp;<sub>Nov 29</sub>
-- [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/) &nbsp;<sub>Nov 29</sub>
-- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) &nbsp;<sub>Nov 28</sub>
-- [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/) &nbsp;<sub>Nov 28</sub>
-- [Gmail &quot;Send as&quot; ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) &nbsp;<sub>Nov 28</sub>
-- [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera) &nbsp;<sub>Nov 28</sub>
+<!-- TECH-NEWS:START -->- [Apple’s improving Siri AI responses through licensing deals with several news publishers](https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc) &nbsp;<sub>Nov 30</sub>
+- [Anthropic’s CEO is still calling for someone to put the brakes on AI](https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown) &nbsp;<sub>Nov 30</sub>
+- [Now Jensen Huang says Nvidia will get tough on AI export controls](https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance) &nbsp;<sub>Nov 30</sub>
+- [Amazon launches AI office apps to challenge Microsoft and Google](https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides) &nbsp;<sub>Nov 30</sub>
+- [I built an LLM where Gemini 4 wrote the initial weights as code &lpar;97% of bytes&rpar;](https://weights-as-code.pages.dev/) &nbsp;<sub>Nov 30</sub>
+- [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver) &nbsp;<sub>Nov 30</sub>
 <!-- TECH-NEWS:END -->
 
 ---
