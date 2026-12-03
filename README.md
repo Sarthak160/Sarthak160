@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Warren Buffett has died](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html) &nbsp;<sub>Dec 1</sub>
-- [Google will allow you to opt out of AI training without losing your search history](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history) &nbsp;<sub>Dec 1</sub>
-- [Anthropic seemed poised to end privacy — then its research dropped](https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped) &nbsp;<sub>Dec 1</sub>
-- [Google reportedly plans to ‘fundamentally shift’ Search with AI](https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report) &nbsp;<sub>Dec 1</sub>
-- [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo) &nbsp;<sub>Dec 1</sub>
-- [Muse Charm launches this week, and it’s going on sale today](https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date) &nbsp;<sub>Dec 1</sub>
+<!-- TECH-NEWS:START -->- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) &nbsp;<sub>Dec 2</sub>
+- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) &nbsp;<sub>Dec 2</sub>
+- [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/) &nbsp;<sub>Dec 2</sub>
+- [Google says its new Gemini 4 voice model is faster — and can speak before you do](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch) &nbsp;<sub>Dec 2</sub>
+- [The end of freelance web development](https://marcarea.com/weblog/2026/11/04/ai-and-me) &nbsp;<sub>Dec 2</sub>
+- [Instagram bans ‘unlabeled realistic AI content’ from recommendations](https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked) &nbsp;<sub>Dec 2</sub>
 <!-- TECH-NEWS:END -->
 
 ---
