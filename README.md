@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) &nbsp;<sub>Dec 2</sub>
-- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) &nbsp;<sub>Dec 2</sub>
-- [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/) &nbsp;<sub>Dec 2</sub>
-- [Google says its new Gemini 4 voice model is faster — and can speak before you do](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch) &nbsp;<sub>Dec 2</sub>
-- [The end of freelance web development](https://marcarea.com/weblog/2026/11/04/ai-and-me) &nbsp;<sub>Dec 2</sub>
-- [Instagram bans ‘unlabeled realistic AI content’ from recommendations](https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked) &nbsp;<sub>Dec 2</sub>
+<!-- TECH-NEWS:START -->- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) &nbsp;<sub>Dec 4</sub>
+- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) &nbsp;<sub>Dec 4</sub>
+- [Silicon Valley, is this your king?](https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress) &nbsp;<sub>Dec 3</sub>
+- [Rumors of the encryption AI apocalypse keep coming](https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors) &nbsp;<sub>Dec 3</sub>
+- [OpenAI slapped with a human rights complaint over its climate pollution](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate) &nbsp;<sub>Dec 3</sub>
+- [NixOS 26.11](https://nixos.org/blog/announcements/2026/nixos-2611/) &nbsp;<sub>Dec 3</sub>
 <!-- TECH-NEWS:END -->
 
 ---
