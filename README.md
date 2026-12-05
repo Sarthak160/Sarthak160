@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) &nbsp;<sub>Dec 4</sub>
-- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) &nbsp;<sub>Dec 4</sub>
-- [Silicon Valley, is this your king?](https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress) &nbsp;<sub>Dec 3</sub>
-- [Rumors of the encryption AI apocalypse keep coming](https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors) &nbsp;<sub>Dec 3</sub>
-- [OpenAI slapped with a human rights complaint over its climate pollution](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate) &nbsp;<sub>Dec 3</sub>
-- [NixOS 26.11](https://nixos.org/blog/announcements/2026/nixos-2611/) &nbsp;<sub>Dec 3</sub>
+<!-- TECH-NEWS:START -->- [Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/) &nbsp;<sub>Dec 5</sub>
+- [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems) &nbsp;<sub>Dec 5</sub>
+- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) &nbsp;<sub>Dec 5</sub>
+- [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys) &nbsp;<sub>Dec 4</sub>
+- [Trump is flip-flopping on Jensen Huang — or is he?](https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth) &nbsp;<sub>Dec 4</sub>
+- [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) &nbsp;<sub>Dec 4</sub>
 <!-- TECH-NEWS:END -->
 
 ---
