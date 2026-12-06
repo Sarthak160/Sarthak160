@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/) &nbsp;<sub>Dec 5</sub>
-- [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems) &nbsp;<sub>Dec 5</sub>
-- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) &nbsp;<sub>Dec 5</sub>
-- [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys) &nbsp;<sub>Dec 4</sub>
-- [Trump is flip-flopping on Jensen Huang — or is he?](https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth) &nbsp;<sub>Dec 4</sub>
-- [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) &nbsp;<sub>Dec 4</sub>
+<!-- TECH-NEWS:START -->- [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/) &nbsp;<sub>Dec 6</sub>
+- [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) &nbsp;<sub>Dec 6</sub>
+- [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party) &nbsp;<sub>Dec 5</sub>
+- [OpenBridge, a modern standard for industrial UIs](https://www.openbridge.no) &nbsp;<sub>Dec 5</sub>
+- [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography) &nbsp;<sub>Dec 5</sub>
+- [The need for at least a third mobile OS option](https://blog.ovalerio.net/archives/3359) &nbsp;<sub>Dec 5</sub>
 <!-- TECH-NEWS:END -->
 
 ---
