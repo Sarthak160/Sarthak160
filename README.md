@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Materia-UI: A Final Fantasy VII UI component library](https://www.materia-ui.com/) &nbsp;<sub>Dec 7</sub>
-- [Ask HN: Were you notified by DoorDash about its 274M-account data breach?](https://news.ycombinator.com/item?id=50795410) &nbsp;<sub>Dec 7</sub>
-- [Welcome to the age of AI paranoia](https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia) &nbsp;<sub>Dec 7</sub>
-- [RCE Exploit in TeamViewer](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/) &nbsp;<sub>Dec 7</sub>
-- [No Internet, No Problem: LoRa for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/) &nbsp;<sub>Dec 7</sub>
-- [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) &nbsp;<sub>Dec 6</sub>
+<!-- TECH-NEWS:START -->- [Google’s Nano Banana 3 AI image generator can match your custom style](https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator) &nbsp;<sub>Dec 8</sub>
+- [Nothing’s Ear Note is a meeting recorder in a nice pair of headphones](https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones) &nbsp;<sub>Dec 8</sub>
+- [The Verge’s 2026 in review](https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables) &nbsp;<sub>Dec 8</sub>
+- [Security Update Regarding HashiCorp CI Systems](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844) &nbsp;<sub>Dec 8</sub>
+- [New York Times sues SpaceX over Grok copyright infringement](https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright) &nbsp;<sub>Dec 8</sub>
+- [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617) &nbsp;<sub>Dec 8</sub>
 <!-- TECH-NEWS:END -->
 
 ---
