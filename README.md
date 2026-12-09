@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Google’s Nano Banana 3 AI image generator can match your custom style](https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator) &nbsp;<sub>Dec 8</sub>
-- [Nothing’s Ear Note is a meeting recorder in a nice pair of headphones](https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones) &nbsp;<sub>Dec 8</sub>
-- [The Verge’s 2026 in review](https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables) &nbsp;<sub>Dec 8</sub>
-- [Security Update Regarding HashiCorp CI Systems](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844) &nbsp;<sub>Dec 8</sub>
-- [New York Times sues SpaceX over Grok copyright infringement](https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright) &nbsp;<sub>Dec 8</sub>
-- [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617) &nbsp;<sub>Dec 8</sub>
+<!-- TECH-NEWS:START -->- [Matthew Prince’s security warning has turned X into crypto vs. Cloudflare](https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare) &nbsp;<sub>Dec 9</sub>
+- [Solitaire shows ads on Windows 11, charges $19.99 a year to remove them](https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/) &nbsp;<sub>Dec 9</sub>
+- [The transition to post-quantum cryptography is urgent but confusing](https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing) &nbsp;<sub>Dec 9</sub>
+- [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/) &nbsp;<sub>Dec 9</sub>
+- [Google is rolling out its Gemini AI agent for work](https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis) &nbsp;<sub>Dec 9</sub>
+- [New York governor says she made ‘over 500’ reforms with the help of AI](https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms) &nbsp;<sub>Dec 9</sub>
 <!-- TECH-NEWS:END -->
 
 ---
