@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Matthew Prince’s security warning has turned X into crypto vs. Cloudflare](https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare) &nbsp;<sub>Dec 9</sub>
-- [Solitaire shows ads on Windows 11, charges $19.99 a year to remove them](https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/) &nbsp;<sub>Dec 9</sub>
-- [The transition to post-quantum cryptography is urgent but confusing](https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing) &nbsp;<sub>Dec 9</sub>
-- [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/) &nbsp;<sub>Dec 9</sub>
-- [Google is rolling out its Gemini AI agent for work](https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis) &nbsp;<sub>Dec 9</sub>
-- [New York governor says she made ‘over 500’ reforms with the help of AI](https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms) &nbsp;<sub>Dec 9</sub>
+<!-- TECH-NEWS:START -->- [Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling](https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing) &nbsp;<sub>Dec 10</sub>
+- [Google’s new Gemini transcription models are built right into the app](https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model) &nbsp;<sub>Dec 10</sub>
+- [Cryptography for normies](https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai) &nbsp;<sub>Dec 10</sub>
+- [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) &nbsp;<sub>Dec 10</sub>
+- [Meet the man who designed Anthropic’s wild corporate structure](https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei) &nbsp;<sub>Dec 10</sub>
+- [I wore Google’s trendy new AI glasses for a week](https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on) &nbsp;<sub>Dec 10</sub>
 <!-- TECH-NEWS:END -->
 
 ---
