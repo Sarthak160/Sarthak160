@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games) &nbsp;<sub>Dec 12</sub>
-- [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) &nbsp;<sub>Dec 12</sub>
-- [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures) &nbsp;<sub>Dec 12</sub>
-- [AI fan films have none of their low-budget predecessors’ human charm](https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman) &nbsp;<sub>Dec 12</sub>
-- [Apple Store subscription trial sign-ups](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups) &nbsp;<sub>Dec 12</sub>
-- [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/) &nbsp;<sub>Dec 12</sub>
+<!-- TECH-NEWS:START -->- [Apple&#39;s password reset is offline with error 503](https://iforgot.apple.com/) &nbsp;<sub>Dec 13</sub>
+- [Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/) &nbsp;<sub>Dec 13</sub>
+- [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/) &nbsp;<sub>Dec 13</sub>
+- [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798) &nbsp;<sub>Dec 13</sub>
+- [The extended Riemann hypothesis](https://math.mit.edu/~drew/erh/) &nbsp;<sub>Dec 12</sub>
+- [I found re-used images in Alzheimer&#39;s papers](https://science.caseyhandmer.com/alzheimers/) &nbsp;<sub>Dec 12</sub>
 <!-- TECH-NEWS:END -->
 
 ---
