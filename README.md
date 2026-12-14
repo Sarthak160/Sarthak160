@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Apple&#39;s password reset is offline with error 503](https://iforgot.apple.com/) &nbsp;<sub>Dec 13</sub>
-- [Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/) &nbsp;<sub>Dec 13</sub>
-- [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/) &nbsp;<sub>Dec 13</sub>
-- [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798) &nbsp;<sub>Dec 13</sub>
-- [The extended Riemann hypothesis](https://math.mit.edu/~drew/erh/) &nbsp;<sub>Dec 12</sub>
-- [I found re-used images in Alzheimer&#39;s papers](https://science.caseyhandmer.com/alzheimers/) &nbsp;<sub>Dec 12</sub>
+<!-- TECH-NEWS:START -->- [Skydive](https://openai.com/index/meet-skydive/) &nbsp;<sub>Dec 14</sub>
+- [OpenAI claims ChatGPT will use your computer faster than you can with Skydive](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use) &nbsp;<sub>Dec 14</sub>
+- [Apple’s iOS 27.3 update expands Siri AI](https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability) &nbsp;<sub>Dec 14</sub>
+- [Permission received from Arm to keep running this site](https://arm.jonpalmisc.com/?date=20261214) &nbsp;<sub>Dec 14</sub>
+- [Apple is delaying Siri Recap and Live Rewind](https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind) &nbsp;<sub>Dec 14</sub>
+- [Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri](https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview) &nbsp;<sub>Dec 14</sub>
 <!-- TECH-NEWS:END -->
 
 ---
