@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Skydive](https://openai.com/index/meet-skydive/) &nbsp;<sub>Dec 14</sub>
-- [OpenAI claims ChatGPT will use your computer faster than you can with Skydive](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use) &nbsp;<sub>Dec 14</sub>
-- [Apple’s iOS 27.3 update expands Siri AI](https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability) &nbsp;<sub>Dec 14</sub>
-- [Permission received from Arm to keep running this site](https://arm.jonpalmisc.com/?date=20261214) &nbsp;<sub>Dec 14</sub>
-- [Apple is delaying Siri Recap and Live Rewind](https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind) &nbsp;<sub>Dec 14</sub>
-- [Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri](https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview) &nbsp;<sub>Dec 14</sub>
+<!-- TECH-NEWS:START -->- [Gemini’s computer use is now free on Mac](https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free) &nbsp;<sub>Dec 15</sub>
+- [The New York Times reaches AI licensing deal with Google](https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal) &nbsp;<sub>Dec 15</sub>
+- [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy) &nbsp;<sub>Dec 15</sub>
+- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) &nbsp;<sub>Dec 15</sub>
+- [AI is getting smarter — and better at hiding what it’s up to](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research) &nbsp;<sub>Dec 15</sub>
+- [Muse AI now has a Windows app](https://www.theverge.com/games/1056824/meta-muse-windows-app) &nbsp;<sub>Dec 15</sub>
 <!-- TECH-NEWS:END -->
 
 ---
