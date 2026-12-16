@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Gemini’s computer use is now free on Mac](https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free) &nbsp;<sub>Dec 15</sub>
-- [The New York Times reaches AI licensing deal with Google](https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal) &nbsp;<sub>Dec 15</sub>
-- [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy) &nbsp;<sub>Dec 15</sub>
-- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) &nbsp;<sub>Dec 15</sub>
-- [AI is getting smarter — and better at hiding what it’s up to](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research) &nbsp;<sub>Dec 15</sub>
-- [Muse AI now has a Windows app](https://www.theverge.com/games/1056824/meta-muse-windows-app) &nbsp;<sub>Dec 15</sub>
+<!-- TECH-NEWS:START -->- [Photoshop and Lightroom will let you disable generative AI](https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai) &nbsp;<sub>Dec 16</sub>
+- [States sue AI giants to halt ‘ultrahazardous’ AI development](https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity) &nbsp;<sub>Dec 16</sub>
+- [ChatGPT’s Skydive is a wild vision of the AI computer future](https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on) &nbsp;<sub>Dec 16</sub>
+- [AI shopping is glitchy, messy, and maybe great for business](https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism) &nbsp;<sub>Dec 16</sub>
+- [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app) &nbsp;<sub>Dec 16</sub>
+- [I figured out how to handle cell phones in my classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved) &nbsp;<sub>Dec 16</sub>
 <!-- TECH-NEWS:END -->
 
 ---
