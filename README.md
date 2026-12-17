@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Photoshop and Lightroom will let you disable generative AI](https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai) &nbsp;<sub>Dec 16</sub>
-- [States sue AI giants to halt ‘ultrahazardous’ AI development](https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity) &nbsp;<sub>Dec 16</sub>
-- [ChatGPT’s Skydive is a wild vision of the AI computer future](https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on) &nbsp;<sub>Dec 16</sub>
-- [AI shopping is glitchy, messy, and maybe great for business](https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism) &nbsp;<sub>Dec 16</sub>
-- [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app) &nbsp;<sub>Dec 16</sub>
-- [I figured out how to handle cell phones in my classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved) &nbsp;<sub>Dec 16</sub>
+<!-- TECH-NEWS:START -->- [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) &nbsp;<sub>Dec 17</sub>
+- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) &nbsp;<sub>Dec 16</sub>
+- [Show HN: I&#39;m 80 and built a wisdom playground with AI](https://wisdomtable.ai/) &nbsp;<sub>Dec 16</sub>
+- [Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada/) &nbsp;<sub>Dec 16</sub>
+- [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) &nbsp;<sub>Dec 16</sub>
+- [Own Your Phone](https://www.ownyourphone.org/) &nbsp;<sub>Dec 16</sub>
 <!-- TECH-NEWS:END -->
 
 ---
