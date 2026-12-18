@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) &nbsp;<sub>Dec 17</sub>
-- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) &nbsp;<sub>Dec 16</sub>
-- [Show HN: I&#39;m 80 and built a wisdom playground with AI](https://wisdomtable.ai/) &nbsp;<sub>Dec 16</sub>
-- [Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada/) &nbsp;<sub>Dec 16</sub>
-- [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) &nbsp;<sub>Dec 16</sub>
-- [Own Your Phone](https://www.ownyourphone.org/) &nbsp;<sub>Dec 16</sub>
+<!-- TECH-NEWS:START -->- [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem) &nbsp;<sub>Dec 18</sub>
+- [The Hacker News community in your city](https://meet.hn) &nbsp;<sub>Dec 18</sub>
+- [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law) &nbsp;<sub>Dec 18</sub>
+- [Congress found a guy they’re madder at than Jensen Huang](https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing) &nbsp;<sub>Dec 17</sub>
+- [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227) &nbsp;<sub>Dec 17</sub>
+- [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/) &nbsp;<sub>Dec 17</sub>
 <!-- TECH-NEWS:END -->
 
 ---
