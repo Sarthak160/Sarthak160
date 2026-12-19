@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem) &nbsp;<sub>Dec 18</sub>
-- [The Hacker News community in your city](https://meet.hn) &nbsp;<sub>Dec 18</sub>
-- [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law) &nbsp;<sub>Dec 18</sub>
-- [Congress found a guy they’re madder at than Jensen Huang](https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing) &nbsp;<sub>Dec 17</sub>
-- [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227) &nbsp;<sub>Dec 17</sub>
-- [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/) &nbsp;<sub>Dec 17</sub>
+<!-- TECH-NEWS:START -->- [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) &nbsp;<sub>Dec 19</sub>
+- [Three bugs in Anthropic&#39;s verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) &nbsp;<sub>Dec 18</sub>
+- [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control) &nbsp;<sub>Dec 18</sub>
+- [FTC and DOJ say that reverse acquihires need to go through antitrust review](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust) &nbsp;<sub>Dec 18</sub>
+- [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/) &nbsp;<sub>Dec 18</sub>
+- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) &nbsp;<sub>Dec 18</sub>
 <!-- TECH-NEWS:END -->
 
 ---
