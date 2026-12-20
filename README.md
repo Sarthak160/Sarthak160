@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) &nbsp;<sub>Dec 19</sub>
-- [Three bugs in Anthropic&#39;s verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) &nbsp;<sub>Dec 18</sub>
-- [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control) &nbsp;<sub>Dec 18</sub>
-- [FTC and DOJ say that reverse acquihires need to go through antitrust review](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust) &nbsp;<sub>Dec 18</sub>
-- [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/) &nbsp;<sub>Dec 18</sub>
-- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) &nbsp;<sub>Dec 18</sub>
+<!-- TECH-NEWS:START -->- [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash) &nbsp;<sub>Dec 20</sub>
+- [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/) &nbsp;<sub>Dec 20</sub>
+- [Don&#39;t pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) &nbsp;<sub>Dec 19</sub>
+- [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) &nbsp;<sub>Dec 19</sub>
+- [MIT + NO CLAUDE License &lpar;MITNC-1.0&rpar;](https://github.com/the-shop/mitnc) &nbsp;<sub>Dec 19</sub>
+- [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662) &nbsp;<sub>Dec 19</sub>
 <!-- TECH-NEWS:END -->
 
 ---
