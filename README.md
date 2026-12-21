@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash) &nbsp;<sub>Dec 20</sub>
-- [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/) &nbsp;<sub>Dec 20</sub>
-- [Don&#39;t pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) &nbsp;<sub>Dec 19</sub>
-- [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) &nbsp;<sub>Dec 19</sub>
-- [MIT + NO CLAUDE License &lpar;MITNC-1.0&rpar;](https://github.com/the-shop/mitnc) &nbsp;<sub>Dec 19</sub>
-- [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662) &nbsp;<sub>Dec 19</sub>
+<!-- TECH-NEWS:START -->- [When we look at AI all we see is ourselves](https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know) &nbsp;<sub>Dec 21</sub>
+- [To Anthropic: &quot;Not a great way for paying back what you learned from others&quot;](https://twitter.com/arthurmensch/status/2134902728568774739) &nbsp;<sub>Dec 21</sub>
+- [OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift) &nbsp;<sub>Dec 21</sub>
+- [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) &nbsp;<sub>Dec 20</sub>
+- [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) &nbsp;<sub>Dec 20</sub>
+- [I got a live feed of everyone&#39;s Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) &nbsp;<sub>Dec 20</sub>
 <!-- TECH-NEWS:END -->
 
 ---
