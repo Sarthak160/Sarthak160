@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [When we look at AI all we see is ourselves](https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know) &nbsp;<sub>Dec 21</sub>
-- [To Anthropic: &quot;Not a great way for paying back what you learned from others&quot;](https://twitter.com/arthurmensch/status/2134902728568774739) &nbsp;<sub>Dec 21</sub>
-- [OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift) &nbsp;<sub>Dec 21</sub>
-- [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) &nbsp;<sub>Dec 20</sub>
-- [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) &nbsp;<sub>Dec 20</sub>
-- [I got a live feed of everyone&#39;s Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) &nbsp;<sub>Dec 20</sub>
+<!-- TECH-NEWS:START -->- [Meta Muses can now talk to each other](https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces) &nbsp;<sub>Dec 22</sub>
+- [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044) &nbsp;<sub>Dec 22</sub>
+- [I&#39;m canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983) &nbsp;<sub>Dec 22</sub>
+- [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) &nbsp;<sub>Dec 22</sub>
+- [Claude won&#39;t finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) &nbsp;<sub>Dec 22</sub>
+- [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903) &nbsp;<sub>Dec 22</sub>
 <!-- TECH-NEWS:END -->
 
 ---
