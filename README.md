@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Meta Muses can now talk to each other](https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces) &nbsp;<sub>Dec 22</sub>
-- [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044) &nbsp;<sub>Dec 22</sub>
-- [I&#39;m canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983) &nbsp;<sub>Dec 22</sub>
-- [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) &nbsp;<sub>Dec 22</sub>
-- [Claude won&#39;t finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) &nbsp;<sub>Dec 22</sub>
-- [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903) &nbsp;<sub>Dec 22</sub>
+<!-- TECH-NEWS:START -->- [Meta is glasslighting me on smart glasses privacy](https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses) &nbsp;<sub>Dec 23</sub>
+- [No human in the loop](https://www.theverge.com/features/1055139/no-human-in-the-loop) &nbsp;<sub>Dec 23</sub>
+- [This $99 phone has a vibe-codable OS](https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os) &nbsp;<sub>Dec 23</sub>
+- [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938) &nbsp;<sub>Dec 23</sub>
+- [Clint Eastwood has died](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html) &nbsp;<sub>Dec 23</sub>
+- [Cloudflare&#39;s Responsible AI page stops saying they don&#39;t train LLMs on your data](https://news.ycombinator.com/item?id=51016411) &nbsp;<sub>Dec 23</sub>
 <!-- TECH-NEWS:END -->
 
 ---
