@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Meta is glasslighting me on smart glasses privacy](https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses) &nbsp;<sub>Dec 23</sub>
-- [No human in the loop](https://www.theverge.com/features/1055139/no-human-in-the-loop) &nbsp;<sub>Dec 23</sub>
-- [This $99 phone has a vibe-codable OS](https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os) &nbsp;<sub>Dec 23</sub>
-- [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938) &nbsp;<sub>Dec 23</sub>
-- [Clint Eastwood has died](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html) &nbsp;<sub>Dec 23</sub>
-- [Cloudflare&#39;s Responsible AI page stops saying they don&#39;t train LLMs on your data](https://news.ycombinator.com/item?id=51016411) &nbsp;<sub>Dec 23</sub>
+<!-- TECH-NEWS:START -->- [The night sky is not your server farm](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky) &nbsp;<sub>Dec 24</sub>
+- [OpenAI resumes testing model that wrote poetry and held a wedding](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident) &nbsp;<sub>Dec 24</sub>
+- [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/) &nbsp;<sub>Dec 24</sub>
+- [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/) &nbsp;<sub>Dec 24</sub>
+- [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/) &nbsp;<sub>Dec 23</sub>
+- [Neon vs. Opus: we measured what benchmarks can&#39;t tell you](https://devin.ai/blog/neon-vs-opus) &nbsp;<sub>Dec 23</sub>
 <!-- TECH-NEWS:END -->
 
 ---
