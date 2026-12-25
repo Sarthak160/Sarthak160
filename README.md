@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [The night sky is not your server farm](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky) &nbsp;<sub>Dec 24</sub>
-- [OpenAI resumes testing model that wrote poetry and held a wedding](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident) &nbsp;<sub>Dec 24</sub>
-- [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/) &nbsp;<sub>Dec 24</sub>
-- [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/) &nbsp;<sub>Dec 24</sub>
-- [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/) &nbsp;<sub>Dec 23</sub>
-- [Neon vs. Opus: we measured what benchmarks can&#39;t tell you](https://devin.ai/blog/neon-vs-opus) &nbsp;<sub>Dec 23</sub>
+<!-- TECH-NEWS:START -->- [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth) &nbsp;<sub>Dec 25</sub>
+- [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671) &nbsp;<sub>Dec 25</sub>
+- [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop) &nbsp;<sub>Dec 24</sub>
+- [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) &nbsp;<sub>Dec 24</sub>
+- [Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update) &nbsp;<sub>Dec 24</sub>
+- [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205) &nbsp;<sub>Dec 24</sub>
 <!-- TECH-NEWS:END -->
 
 ---
