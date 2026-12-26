@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth) &nbsp;<sub>Dec 25</sub>
-- [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671) &nbsp;<sub>Dec 25</sub>
-- [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop) &nbsp;<sub>Dec 24</sub>
-- [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) &nbsp;<sub>Dec 24</sub>
-- [Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update) &nbsp;<sub>Dec 24</sub>
-- [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205) &nbsp;<sub>Dec 24</sub>
+<!-- TECH-NEWS:START -->- [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era) &nbsp;<sub>Dec 25</sub>
+- [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147) &nbsp;<sub>Dec 25</sub>
+- [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/) &nbsp;<sub>Dec 25</sub>
+- [Inference Cooperative](https://docs.inference.coop/) &nbsp;<sub>Dec 25</sub>
+- [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) &nbsp;<sub>Dec 25</sub>
+- [The Grug Brained Developer &lpar;2022&rpar;](https://grugbrain.dev/) &nbsp;<sub>Dec 25</sub>
 <!-- TECH-NEWS:END -->
 
 ---
