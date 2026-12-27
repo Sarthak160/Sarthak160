@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era) &nbsp;<sub>Dec 25</sub>
-- [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147) &nbsp;<sub>Dec 25</sub>
-- [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/) &nbsp;<sub>Dec 25</sub>
-- [Inference Cooperative](https://docs.inference.coop/) &nbsp;<sub>Dec 25</sub>
-- [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) &nbsp;<sub>Dec 25</sub>
-- [The Grug Brained Developer &lpar;2022&rpar;](https://grugbrain.dev/) &nbsp;<sub>Dec 25</sub>
+<!-- TECH-NEWS:START -->- [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) &nbsp;<sub>Dec 26</sub>
+- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) &nbsp;<sub>Dec 26</sub>
+- [The bitter lesson of biology: Compute doesn’t always win](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology) &nbsp;<sub>Dec 26</sub>
+- [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial) &nbsp;<sub>Dec 26</sub>
+- [Roughly Here: Finds where you are from network delay alone](https://roughlyhere.com/) &nbsp;<sub>Dec 25</sub>
+- [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth) &nbsp;<sub>Dec 25</sub>
 <!-- TECH-NEWS:END -->
 
 ---
