@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) &nbsp;<sub>Dec 26</sub>
-- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) &nbsp;<sub>Dec 26</sub>
-- [The bitter lesson of biology: Compute doesn’t always win](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology) &nbsp;<sub>Dec 26</sub>
-- [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial) &nbsp;<sub>Dec 26</sub>
-- [Roughly Here: Finds where you are from network delay alone](https://roughlyhere.com/) &nbsp;<sub>Dec 25</sub>
-- [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth) &nbsp;<sub>Dec 25</sub>
+<!-- TECH-NEWS:START -->- [I’m ready to hand my inbox over to AI](https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents) &nbsp;<sub>Dec 28</sub>
+- [The year AI broke our faith in the written world](https://www.theverge.com/tech/1062023/pangram-ai-writing-2026) &nbsp;<sub>Dec 28</sub>
+- [The AI race to where?](https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win) &nbsp;<sub>Dec 28</sub>
+- [I&#39;m Exhausted](https://news.ycombinator.com/item?id=51083345) &nbsp;<sub>Dec 28</sub>
+- [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/) &nbsp;<sub>Dec 28</sub>
+- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) &nbsp;<sub>Dec 28</sub>
 <!-- TECH-NEWS:END -->
 
 ---
