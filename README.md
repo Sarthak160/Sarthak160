@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [I’m ready to hand my inbox over to AI](https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents) &nbsp;<sub>Dec 28</sub>
-- [The year AI broke our faith in the written world](https://www.theverge.com/tech/1062023/pangram-ai-writing-2026) &nbsp;<sub>Dec 28</sub>
-- [The AI race to where?](https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win) &nbsp;<sub>Dec 28</sub>
-- [I&#39;m Exhausted](https://news.ycombinator.com/item?id=51083345) &nbsp;<sub>Dec 28</sub>
-- [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/) &nbsp;<sub>Dec 28</sub>
-- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) &nbsp;<sub>Dec 28</sub>
+<!-- TECH-NEWS:START -->- [PlayStation has been training AI on your personal data for months](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training) &nbsp;<sub>Dec 29</sub>
+- [Claude’s office suite is a logical step toward workplace slopification](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop) &nbsp;<sub>Dec 29</sub>
+- [A guide to Congress’ big plans for Big Tech](https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers) &nbsp;<sub>Dec 29</sub>
+- [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) &nbsp;<sub>Dec 29</sub>
+- [OpenRouter for Uncensored Models](https://openuncensored.com) &nbsp;<sub>Dec 29</sub>
+- [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) &nbsp;<sub>Dec 29</sub>
 <!-- TECH-NEWS:END -->
 
 ---
