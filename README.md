@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing) &nbsp;<sub>Dec 30</sub>
-- [The year AI hacked it all](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic) &nbsp;<sub>Dec 30</sub>
-- [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) &nbsp;<sub>Dec 30</sub>
-- [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) &nbsp;<sub>Dec 30</sub>
-- [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) &nbsp;<sub>Dec 29</sub>
-- [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording) &nbsp;<sub>Dec 29</sub>
+<!-- TECH-NEWS:START -->- [2026’s biggest power play](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids) &nbsp;<sub>Dec 31</sub>
+- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) &nbsp;<sub>Dec 31</sub>
+- [WhatsApp&#39;s metadata collection undermines end-to-end encryption](https://symbolic.software/blog/2026-12-30-whatsapp/) &nbsp;<sub>Dec 31</sub>
+- [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) &nbsp;<sub>Dec 30</sub>
+- [RSS is the modern web at a more sensible pace](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html) &nbsp;<sub>Dec 30</sub>
+- [Down the USB-C rabbit hole](https://chuck.is/usb-c/) &nbsp;<sub>Dec 30</sub>
 <!-- TECH-NEWS:END -->
 
 ---
