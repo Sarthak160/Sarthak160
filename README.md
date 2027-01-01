@@ -280,12 +280,12 @@ High-performance parser for the **PostgreSQL wire protocol**, tuned to handle **
 
 <sub>Auto-updated daily from Hacker News, TechCrunch AI, and The Verge — <a href="#">see workflow</a></sub>
 
-<!-- TECH-NEWS:START -->- [2026’s biggest power play](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids) &nbsp;<sub>Dec 31</sub>
-- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) &nbsp;<sub>Dec 31</sub>
-- [WhatsApp&#39;s metadata collection undermines end-to-end encryption](https://symbolic.software/blog/2026-12-30-whatsapp/) &nbsp;<sub>Dec 31</sub>
-- [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) &nbsp;<sub>Dec 30</sub>
-- [RSS is the modern web at a more sensible pace](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html) &nbsp;<sub>Dec 30</sub>
-- [Down the USB-C rabbit hole](https://chuck.is/usb-c/) &nbsp;<sub>Dec 30</sub>
+<!-- TECH-NEWS:START -->- [Meet the new tech laws of 2027](https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027) &nbsp;<sub>Jan 1</sub>
+- [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902) &nbsp;<sub>Jan 1</sub>
+- [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/) &nbsp;<sub>Jan 1</sub>
+- [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671) &nbsp;<sub>Dec 31</sub>
+- [Ask HN: Good alternatives to Claude?](https://news.ycombinator.com/item?id=51139409) &nbsp;<sub>Dec 31</sub>
+- [Grok 5](https://spacexsi.com/news/grok-5) &nbsp;<sub>Dec 31</sub>
 <!-- TECH-NEWS:END -->
 
 ---
